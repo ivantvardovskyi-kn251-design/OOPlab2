@@ -1,0 +1,27 @@
+# Список станцій: STATION назва частота
+STATION Lux_FM 88.5
+STATION Hit_FM 90.0
+STATION Radio_ROKS 103.5
+STATION Kiss_FM 106.5
+# Команди керування
+SELECT Hit_FM
+ON
+VOL+
+VOL+
+SELECT Hit_FM
+UP
+UP
+UP
+STOP
+VOL-
+SELECT Kiss_FM
+DOWN
+DOWN
+DOWN
+DOWN
+DOWN
+DOWN
+STOP
+SELECT Unknown_FM
+OFF
+VOL+
